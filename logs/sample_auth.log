@@ -1,0 +1,54 @@
+Feb  5 10:15:23 server sshd[12345]: Accepted password for root from 192.168.1.10 port 22 ssh2
+Feb  5 10:16:01 server sshd[12346]: Failed password for root from 192.168.1.100 port 22 ssh2
+Feb  5 10:16:05 server sshd[12347]: Failed password for root from 192.168.1.100 port 22 ssh2
+Feb  5 10:16:09 server sshd[12348]: Failed password for root from 192.168.1.100 port 22 ssh2
+Feb  5 10:16:13 server sshd[12349]: Failed password for root from 192.168.1.100 port 22 ssh2
+Feb  5 10:16:17 server sshd[12350]: Failed password for root from 192.168.1.100 port 22 ssh2
+Feb  5 10:17:01 server sshd[12351]: Failed password for invalid user admin from 10.0.0.50 port 22 ssh2
+Feb  5 10:17:05 server sshd[12352]: Failed password for invalid user admin from 10.0.0.50 port 22 ssh2
+Feb  5 10:17:09 server sshd[12353]: Failed password for invalid user admin from 10.0.0.50 port 22 ssh2
+Feb  5 10:18:22 server sshd[12354]: Accepted password for user1 from 192.168.1.20 port 22 ssh2
+Feb  5 10:19:15 server sshd[12355]: Failed password for root from 203.0.113.25 port 22 ssh2
+Feb  5 10:19:18 server sshd[12356]: Failed password for root from 203.0.113.25 port 22 ssh2
+Feb  5 10:20:01 server sudo[12357]: pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=/dev/pts/0 ruser=user1 rhost=  user=user1
+Feb  5 10:21:10 server sshd[12358]: Failed password for root from 198.51.100.10 port 22 ssh2
+Feb  5 10:21:12 server sshd[12359]: Failed password for root from 198.51.100.10 port 22 ssh2
+Feb  5 10:21:14 server sshd[12360]: Failed password for root from 198.51.100.10 port 22 ssh2
+Feb  5 10:21:16 server sshd[12361]: Failed password for root from 198.51.100.10 port 22 ssh2
+Feb  5 10:22:30 server sshd[12362]: Accepted password for admin from 192.168.1.30 port 22 ssh2
+Feb  5 10:23:45 server sshd[12363]: Failed password for invalid user test from 172.16.0.100 port 22 ssh2
+Feb  5 10:23:47 server sshd[12364]: Failed password for invalid user test from 172.16.0.100 port 22 ssh2
+Feb  5 10:23:49 server sshd[12365]: Failed password for invalid user test from 172.16.0.100 port 22 ssh2
+Feb  5 10:24:00 server sshd[12366]: Failed password for invalid user mysql from 172.16.0.100 port 22 ssh2
+Feb  5 10:24:02 server sshd[12367]: Failed password for invalid user mysql from 172.16.0.100 port 22 ssh2
+Feb  5 10:24:04 server sshd[12368]: Failed password for invalid user mysql from 172.16.0.100 port 22 ssh2
+Feb  5 10:24:06 server sshd[12369]: Failed password for invalid user mysql from 172.16.0.100 port 22 ssh2
+Feb  5 10:24:08 server sshd[12370]: Failed password for invalid user mysql from 172.16.0.100 port 22 ssh2
+Feb  5 10:25:15 server apache2[12371]: [error] [client 192.168.1.50] user admin: authentication failure for /admin/login
+Feb  5 10:25:18 server apache2[12372]: [error] [client 192.168.1.50] user admin: authentication failure for /admin/login
+Feb  5 10:25:21 server apache2[12373]: [error] [client 192.168.1.50] user admin: authentication failure for /admin/login
+Feb  5 10:26:30 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=203.0.113.99 DST=192.168.1.1 LEN=60 TOS=0x00
+Feb  5 10:26:31 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=203.0.113.99 DST=192.168.1.1 LEN=60 TOS=0x00
+Feb  5 10:26:32 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=203.0.113.99 DST=192.168.1.1 LEN=60 TOS=0x00
+Feb  5 10:27:00 server sshd[12380]: Received disconnect from 192.168.1.100 port 22:11: disconnected by user
+Feb  5 10:28:10 server sshd[12381]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:28:12 server sshd[12382]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:28:14 server sshd[12383]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:28:16 server sshd[12384]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:28:18 server sshd[12385]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:28:20 server sshd[12386]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:28:22 server sshd[12387]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:28:24 server sshd[12388]: Failed password for root from 45.33.22.11 port 22 ssh2
+Feb  5 10:29:00 server nginx[12390]: 192.168.1.75 - - [05/Feb/2024:10:29:00 +0000] "POST /wp-login.php HTTP/1.1" 200 512
+Feb  5 10:30:15 server nginx[12391]: 192.168.1.75 - - [05/Feb/2024:10:30:15 +0000] "POST /wp-login.php HTTP/1.1" 401 512
+Feb  5 10:30:20 server nginx[12392]: 192.168.1.75 - - [05/Feb/2024:10:30:20 +0000] "POST /wp-login.php HTTP/1.1" 401 512
+Feb  5 10:30:25 server nginx[12393]: 192.168.1.75 - - [05/Feb/2024:10:30:25 +0000] "POST /wp-login.php HTTP/1.1" 401 512
+Feb  5 10:31:00 server sshd[12394]: Accepted publickey for developer from 192.168.1.40 port 22 ssh2
+Feb  5 10:32:30 server postfix/smtpd[12395]: warning: unknown[185.220.101.1]: SASL LOGIN authentication failed
+Feb  5 10:32:35 server postfix/smtpd[12396]: warning: unknown[185.220.101.2]: SASL LOGIN authentication failed
+Feb  5 10:32:40 server postfix/smtpd[12397]: warning: unknown[185.220.101.3]: SASL LOGIN authentication failed
+Feb  5 10:33:00 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=45.33.22.11 DST=192.168.1.1 LEN=40 TOS=0x00
+Feb  5 10:33:01 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=45.33.22.11 DST=192.168.1.1 LEN=40 TOS=0x00
+Feb  5 10:33:02 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=45.33.22.11 DST=192.168.1.1 LEN=40 TOS=0x00
+Feb  5 10:33:03 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=45.33.22.11 DST=192.168.1.1 LEN=40 TOS=0x00
+Feb  5 10:33:04 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=45.33.22.11 DST=192.168.1.1 LEN=40 TOS=0x00

@@ -1,0 +1,22 @@
+# Log Scanner - Requirements
+# Core dependencies for log analysis
+
+# No external packages required - using Python standard library only
+# However, for enhanced functionality you may use:
+# 
+# For date/time parsing:
+# python-dateutil>=2.8.0
+#
+# For better regex handling (optional):
+# regex>=2020.0.0
+#
+# For JSON output (optional):
+# json5>=0.9.0
+#
+# Current implementation uses only Python standard library:
+# - re (regex)
+# - collections (defaultdict, Counter)
+# - datetime
+# - os, pathlib (file operations)
+# - argparse (CLI)
+# - logging (logging)
